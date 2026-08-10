@@ -3,6 +3,7 @@ Autotools
 backport
 breakpoint
 CLion
+classpath
 CMake
 Codium
 csharp
@@ -26,6 +27,7 @@ LLM
 LLMs
 Javascript
 javascript
+jlink
 Makefile
 makefiles
 Neovim
