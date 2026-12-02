@@ -51,6 +51,7 @@ The [`go` snap](https://snapcraft.io/go) let's you install the following Golang 
 
 | Ubuntu version | available Golang versions | {lpsrc}`golang-defaults` version | 
 | --- | --- | --- |
+| 26.10 (Stonking Stingray)   | 1.26, **1.27** | 1.27 |
 | 26.04 (Resolute Raccoon)     | 1.23, 1.24, 1.25, **1.26** | 1.26 |
 | 25.10 (Questing Quokka)     | 1.23, **1.24** | 1.24 |
 | 25.04 (Plucky Puffin)       | 1.23, **1.24** | 1.24 |
