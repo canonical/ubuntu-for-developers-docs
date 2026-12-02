@@ -68,6 +68,9 @@ The [`go` snap](https://snapcraft.io/go) let's you install the following Golang 
 
 | Golang version | Source package | 
 |----------------|----------------|
+| 1.27 | {lpsrc}`golang-1.27` |
+| 1.26 | {lpsrc}`golang-1.26` |
+| 1.25 | {lpsrc}`golang-1.25` |
 | 1.24 | {lpsrc}`golang-1.24` |
 | 1.23 | {lpsrc}`golang-1.23` |
 | 1.22 | {lpsrc}`golang-1.22` |
