@@ -51,12 +51,13 @@ The [`go` snap](https://snapcraft.io/go) let's you install the following Golang 
 
 | Ubuntu version | available Golang versions | {lpsrc}`golang-defaults` version | 
 | --- | --- | --- |
-| 26.04 (Resolute Raccoon)     | 1.23, 1.24, 1.25, **1.26** | 1.26 |
-| 25.10 (Questing Quokka)     | 1.23, **1.24** | 1.24 |
+| 26.10 (Stonking Stingray)   | 1.26, **1.27** | 1.27 |
+| 26.04 (Resolute Raccoon)    | 1.23, **1.24**, **1.25**, **1.26** | 1.26 |
+| 25.10 (Questing Quokka)     | 1.23, **1.24**, 1.25 | 1.24 |
 | 25.04 (Plucky Puffin)       | 1.23, **1.24** | 1.24 |
 | 24.10 (Oracular Oriole)     | **1.22**, **1.23** | 1.23 |
-| 24.04 LTS (Noble Numbat)    | 1.21, **1.22**, 1.23 | 1.22 |
-| 22.04 LTS (Jammy Jellyfish) | 1.13, **1.17**, **1.18**, 1.20, 1.21, 1.22, 1.23 | 1.18 |
+| 24.04 LTS (Noble Numbat)    | 1.21, **1.22**, 1.23, 1.24, 1.25, 1.26 | 1.22 |
+| 22.04 LTS (Jammy Jellyfish) | 1.13, **1.17**, **1.18**, 1.20, 1.21, 1.22, 1.23, 1.24, 1.25, 1.26 | 1.18 |
 | 20.04 LTS (Focal Fossa)     | **1.13**, **1.14**, 1.16, 1.18, 1.20, 1.21, 1.22 | 1.13 |
 | 18.04 LTS (Bionic Beaver)   | 1.8, 1.9, **1.10**, 1.13, 1.16, 1.18 | 1.10 |
 | 16.04 LTS (Xenial Xerus)    | **1.6**, 1.9, **1.10**, 1.13 | 1.6 |
@@ -67,6 +68,9 @@ The [`go` snap](https://snapcraft.io/go) let's you install the following Golang 
 
 | Golang version | Source package | 
 |----------------|----------------|
+| 1.27 | {lpsrc}`golang-1.27` |
+| 1.26 | {lpsrc}`golang-1.26` |
+| 1.25 | {lpsrc}`golang-1.25` |
 | 1.24 | {lpsrc}`golang-1.24` |
 | 1.23 | {lpsrc}`golang-1.23` |
 | 1.22 | {lpsrc}`golang-1.22` |
