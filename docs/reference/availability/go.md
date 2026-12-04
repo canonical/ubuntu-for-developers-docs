@@ -15,7 +15,8 @@ The [`go` snap](https://snapcraft.io/go) let's you install the following Golang 
 
 | Golang Version | Snap Channel |
 | --- | --- |
-| 1.26 | `latest/edge` |
+| 1.27 (FIPS certified) | `1.27-fips/stable` |
+| 1.27 | `latest/stable`, `1.27/stable` |
 | 1.26 (FIPS certified) | `1.26-fips/stable` |
 | 1.26 | `1.26/stable` |
 | 1.25 (FIPS certified) | `1.25-fips/stable` |

@@ -13,6 +13,8 @@ This page lists Python versions available in Ubuntu releases.
 
 | Ubuntu version | available Python 3 versions | {lpsrc}`python3-defaults` version |
 | --- | --- | --- |
+| 26.10 (Stonking Stingray)   | **3.14**, 3.15 | 3.14 |
+| 26.04 LTS (Resolute Raccoon) | **3.14** | 3.14 |
 | 25.10 (Questing Quokka)     | **3.13**, 3.14 | 3.13 |
 | 25.04 (Plucky Puffin)       | **3.13** | 3.13 |
 | 24.10 (Oracular Oriole)     | **3.12**, 3.13 | 3.12 |
@@ -28,6 +30,7 @@ This page lists Python versions available in Ubuntu releases.
 
 | Python 3 version | Source package | 
 |------------------|----------------|
+| 3.15 | {lpsrc}`python3.15` |
 | 3.14 | {lpsrc}`python3.14` |
 | 3.13 | {lpsrc}`python3.13` |
 | 3.12 | {lpsrc}`python3.12` |
